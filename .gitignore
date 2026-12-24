@@ -1,0 +1,11 @@
+# Local demo data, test leftovers, and editor/OS metadata
+.local/
+data/
+owner-replies/
+.fishbowl_device_token
+*.tmp
+.DS_Store
+Thumbs.db
+*.log
+*.bak
+*.swp
