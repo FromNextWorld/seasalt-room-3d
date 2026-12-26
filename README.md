@@ -2,6 +2,8 @@
 
 以 Three.js 和 GLB 资产实现的海盐小屋实时漫游：在同一间海边客厅里走动、切换双角色视角、做动作、换表情并玩电视小游戏。
 
+**在线直接进屋看海（免下载）**：[https://abaogame.fun/room/](https://abaogame.fun/room/)
+
 ![海盐小屋实机预览](docs/preview-room.png)
 
 角色细节与电视小游戏也经过本机浏览器验收：
