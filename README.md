@@ -61,7 +61,7 @@ server.mjs              只监听本机的静态服务与本地演示 API
 
 ## 项目关系
 
-这是独立聚焦 3D 小屋的仓库，源头是 [FromNextWorld/dafeiyu](https://github.com/FromNextWorld/dafeiyu) 的 `cottage/` 旧版。主仓还包括 Windows 桌宠、Android 希希和其他示例；该主仓的 cottage 文档与 MIT / CC BY / Meshy 署名写法作为本仓许可整理参考。本仓最新代码取自线上只读导出的 `/room/`，并不是旧 cottage 的简单复制。
+这是独立聚焦 3D 小屋的仓库，同系列核心数字生命与多智能体运行时底座已独立开源在 [FromNextWorld/seasalt-harness](https://github.com/FromNextWorld/seasalt-harness)。本仓沿用系列仓库的 MIT / CC BY / Meshy 许可署名写法，最新代码取自线上只读导出的 `/room/`，为可独立运行的 3D 小屋开源版本。
 
 ## 许可与署名
 
